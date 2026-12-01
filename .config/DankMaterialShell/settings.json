@@ -1,7 +1,7 @@
 {
   "currentThemeName": "custom",
   "currentThemeCategory": "registry",
-  "customThemeFile": "/home/wan/.config/dms/themes/tokyoNightNightMoon/theme.json",
+  "customThemeFile": "/home/wan/.config/dms/themes/detroit87/theme.json",
   "matugenScheme": "scheme-content",
   "matugenTargetMonitor": "DP-3",
   "widgetBackgroundColor": "sc",
@@ -82,7 +82,7 @@
     }
   ],
   "centeringMode": "geometric",
-  "appLauncherGridColumns": 5,
+  "appLauncherGridColumns": 4,
   "spotlightSectionViewModes": {
     "apps": "list"
   },
@@ -401,7 +401,8 @@
       "shadowCustomColor": "#000000",
       "followInterfaceStyle": true,
       "widgetFollowInterfaceStyle": false,
-      "attachToScreenEdge": false
+      "attachToScreenEdge": false,
+      "widgetPadding": 7
     },
     {
       "id": "bar1793109443158",
@@ -474,7 +475,7 @@
         }
       ],
       "spacing": 0,
-      "innerPadding": 2,
+      "innerPadding": -2,
       "bottomGap": 0,
       "transparency": 1,
       "widgetTransparency": 0.78,
@@ -529,10 +530,11 @@
       "attachToScreenEdge": false,
       "island": true,
       "dot": false,
-      "islandCompactThickness": 38,
+      "islandCompactThickness": 34,
       "islandHomeClockDisplay": "both",
       "islandSatellitesEnabled": true,
-      "widgetStyle": "pills"
+      "widgetStyle": "pills",
+      "islandSatelliteGap": 8
     },
     {
       "id": "dot1793109573616",
@@ -642,7 +644,10 @@
       "widgetFollowInterfaceStyle": false,
       "attachToScreenEdge": false,
       "island": false,
-      "dot": true
+      "dot": true,
+      "widgetPadding": 7,
+      "islandCompactThickness": 34,
+      "islandSatelliteGap": 8
     }
   ],
   "builtInPluginSettings": {
@@ -677,11 +682,12 @@
       "showOnLastDisplay": true,
       "position": 1,
       "mode": "compact",
+      "middleClickAction": "close",
       "taskbarAlign": "center",
       "widgetExpansion": "popout",
       "iconSize": 40,
-      "spacing": 4,
-      "itemSpacing": 4,
+      "spacing": 6,
+      "itemSpacing": 6,
       "margin": 0,
       "bottomGap": 0,
       "transparency": 1,
@@ -828,5 +834,26 @@
       "city": true
     }
   },
-  "avatarRing": "none"
+  "avatarRing": "none",
+  "registryThemeVariants": {
+    "detroit87": {
+      "dark": {
+        "flavor": "ultra",
+        "accent": "brutal"
+      }
+    }
+  },
+  "interfaceStyle": "classic",
+  "density": "compact",
+  "sectionDividerOpacity": 0.1,
+  "foregroundLayerTransparency": 1,
+  "blurLayerOutlineOpacity": 0,
+  "blurBorderOpacity": 0.35,
+  "focusRingEnabled": true,
+  "buttonColorMode": "primary",
+  "containerSaturation": 100,
+  "controlCenterTileColorMode": "primary",
+  "niriOverviewOverlayEnabled": true,
+  "dankLauncherV2ShowSourceBadges": true,
+  "dankLauncherV2BorderEnabled": false
 }
