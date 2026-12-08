@@ -1,0 +1,196 @@
+[bar]
+order = [ "Transparente" ]
+
+    [bar.Transparente]
+    background_opacity = 0.0
+    capsule = true
+    center = [ "workspaces" ]
+    color = "primary"
+    compositor_blur = false
+    concave_edge_corners = false
+    end = [ "tray", "widget", "wallpaper", "notifications", "clipboard", "bluetooth", "volume", "group:g2" ]
+    font_family = "Figtree"
+    margin_ends = 0
+    shadow = false
+    start = [ "cpu", "ram", "group:g1" ]
+
+        [[bar.Transparente.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g1"
+        members = [ "media", "cat" ]
+        opacity = 1.0
+        padding = 6.0
+
+        [[bar.Transparente.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g2"
+        members = [ "clock", "session" ]
+        opacity = 1.0
+        padding = 6.0
+
+[control_center]
+hidden_tabs = [ "monitor", "power" ]
+
+    [[control_center.shortcuts]]
+    type = "notification"
+
+[lockscreen]
+fingerprint = false
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@DP-3" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-3"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "DP-3"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-3".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[osd.kinds]
+media = false
+media_volume = false
+
+[plugins]
+enabled = [ "noctalia/bongocat", "oldirtty/color_picker" ]
+
+[shell]
+app_icon_color = "on_surface_variant"
+font_family = "Figtree"
+
+    [shell.launcher]
+    layout = "simple"
+
+    [shell.panel]
+    clipboard_position = "auto"
+    control_center_placement = "floating"
+    open_near_click_clipboard = true
+    open_near_click_launcher = true
+    open_near_click_wallpaper = true
+    session_placement = "floating"
+    wallpaper_placement = "floating"
+
+[theme]
+builtin = "Tokyo-Night"
+community_palette = "ADW"
+custom_palette = "theme"
+mode = "dark"
+source = "builtin"
+wallpaper_scheme = "m3-content"
+
+[wallpaper]
+directory = "/home/wan/Imágenes/WP"
+per_monitor_directories = true
+transition = [ "crt", "disc", "honeycomb", "melt", "vortex", "wipe" ]
+
+    [wallpaper.automation]
+    enabled = true
+
+    [wallpaper.default]
+    path = "/home/wan/Imágenes/WP/1369354.jpeg"
+
+    [wallpaper.last]
+    path = "/home/wan/Imágenes/WP/wallhaven-5yg5y9.jpg"
+
+    [wallpaper.monitors.DP-3]
+    path = "/home/wan/Imágenes/WP/wallhaven-5yg5y9.jpg"
+
+    [wallpaper.monitors.HDMI-A-1]
+    path = "/home/wan/Imágenes/WP/kdaakali1.png"
+
+[widget.cat]
+audio_spectrum = true
+scale = 1.25
+tappy_mode = true
+type = "noctalia/bongocat:cat"
+
+[widget.media]
+hide_when_idle = true
+max_length = 165
+min_length = 81
+rotate_album_art = true
+title_scroll = "always"
+
+[widget.notifications]
+hide_when_no_unread = true
+
+[widget.tray]
+detached_panel = true
+drawer = true
+drawer_background_opacity = 0.99
+
+[widget.volume]
+show_label = false
+
+[widget.widget]
+type = "oldirtty/color_picker:widget"
+
+[widget.workspaces]
+show_labels = false
+style = "focus_hint"
