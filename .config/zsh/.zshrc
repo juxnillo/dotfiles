@@ -90,7 +90,7 @@ export PATH=$PATH:/home/wan/.spicetify
 alias  wget="wget --hsts-file=$XDG_DATA_HOME/wget-hsts"
 
 # Android
-alias adb= "HOME="$XDG_DATA_HOME"/android adb"
+alias adb="HOME="$XDG_DATA_HOME"/android /usr/bin/adb"
 
 # Histfile config
 export HISTFILE="$XDG_CONFIG_HOME/zsh/.zsh_history"

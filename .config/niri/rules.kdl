@@ -22,6 +22,10 @@ window-rule {
         inactive-color "#00000064"
     }
 }
+
+debug {
+    honor-xdg-activation-with-invalid-serial
+}
 layer-rule {
     match namespace="dms:blurwallpaper"
     place-within-backdrop true

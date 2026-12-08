@@ -10,7 +10,7 @@
 
 include "outputs.kdl"
 include "misc.kdl"
-include "dms/colors.kdl"
+include "colors.kdl"
 include "layout.kdl"
 include "autostart.kdl"
 include "binds.kdl"
