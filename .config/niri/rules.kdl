@@ -27,6 +27,6 @@ debug {
     honor-xdg-activation-with-invalid-serial
 }
 layer-rule {
-    match namespace="dms:blurwallpaper"
+    match namespace="^noctalia-backdrop"
     place-within-backdrop true
 }
