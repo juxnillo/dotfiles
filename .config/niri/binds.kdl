@@ -1,12 +1,12 @@
 binds {
 // Binds Personales
-    Mod+A { spawn "kitty"; }
+    Mod+A { spawn-sh "kitty"; }
     Mod+D { spawn-sh "noctalia msg panel-toggle launcher" ; }
     Mod+E { spawn-sh "noctalia msg panel-toggle session" ; }
     Mod+1 { spawn "brave-origin-nightly" ; }
-    Mod+2 { spawn-sh "kitty nvim" ; }
-    Mod+3 { spawn "zeditor" ; }
-    Mod+4 { spawn-sh "kitty tmux" ; }
+    Mod+2 { spawn-sh "zeditor" ; }
+    Mod+3 { spawn "" ; }
+    Mod+4 { spawn-sh "" ; }
 
 // Niri Actions
     Mod+S repeat=false { toggle-overview; }
