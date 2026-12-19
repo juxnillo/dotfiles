@@ -74,7 +74,11 @@ else
 fi
 
 # Prompt Themes (clean-detailed, atomic, tokyonight_storm, tokyo, easy-term, gruvbox, broski)
-eval "$(oh-my-posh init zsh --config $HOME/.config/ohmyposh/broski-theme.omp.json)"
+# eval "$(oh-my-posh init zsh --config $HOME/.config/ohmyposh/broski-theme.omp.json)"
+
+# Prompt Starship
+#
+eval "$(starship init zsh)"
 
 # theFUCK
 if (( ${+commands[thefuck]} )); then
@@ -82,12 +86,11 @@ if (( ${+commands[thefuck]} )); then
 fi
 
 # Spicetify Update
-
 alias spiceupdate="spicetify update && spicetify restore && spicetify backup && spicetify backup apply"
 export PATH=$PATH:/home/wan/.spicetify
 
 # WGET
-alias  wget="wget --hsts-file=$XDG_DATA_HOME/wget-hsts"
+alias wget="wget --hsts-file=$XDG_DATA_HOME/wget-hsts"
 
 # Android
 alias adb="HOME="$XDG_DATA_HOME"/android /usr/bin/adb"
@@ -98,5 +101,3 @@ export HISTSIZE=10000
 export SAVEHIST=10000
 setopt EXTENDED_HISTORY
 setopt INC_APPEND_HISTORY
-
-
