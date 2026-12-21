@@ -1,11 +1,8 @@
 # Exports
-export PATH="$PATH:/home/wan/.local/bin"
+typeset -U path
 export EZA_COLORS="di=35:ln=92:ex=93:*.rs=31"
 export PNPM_HOME="/home/wan/.local/share/pnpm"
-case ":$PATH:" in
-  *":$PNPM_HOME:"*) ;;
-  *) export PATH="$PNPM_HOME:$PATH" ;;
-esac
+path=("$PNPM_HOME" $path "$HOME/.local/bin")
 
 # Sources
 source /usr/share/fzf/completion.zsh
@@ -14,11 +11,14 @@ source /usr/share/fzf/key-bindings.zsh
 # Plugins Zap
 [ -f "${XDG_DATA_HOME:-$HOME/.local/share}/zap/zap.zsh" ] && source "${XDG_DATA_HOME:-$HOME/.local/share}/zap/zap.zsh"
 plug "zsh-users/zsh-autosuggestions"
-plug "zsh-users/zsh-syntax-highlighting"
 plug "zsh-users/zsh-history-substring-search"
+bindkey '^[[A' history-substring-search-up
+bindkey '^[[B' history-substring-search-down
+bindkey '^[OA' history-substring-search-up
+bindkey '^[OB' history-substring-search-down
 
 # Alias Pacman
-alias update="sudo pacman -Syu && paru -Syu"
+alias update="paru -Syu"
 alias pac="sudo pacman -S"
 alias yeet="sudo pacman -Rns"
 alias pacls="pacman -Q"
@@ -37,7 +37,7 @@ alias l.='eza -a | grep -E "^\."'
 alias untar="tar -zxvf"
 alias lobby="rm -rf"
 alias fuckoff="pkill -u"
-alias reload="source ~/.config/zsh/.zshrc"
+alias reload="exec zsh"
 alias mkdir="mkdir -pv"
 alias mount="mount | column -t"
 alias ..="cd .."
@@ -62,12 +62,15 @@ alias gl="git pull"
 alias vpnon="sudo wg-quick up proton"
 alias vpnoff="sudo wg-quick down proton"
 alias ping="ping -c 5"
-alias fastping="ping -c 100 -s.2"
+alias fastping="/usr/bin/ping -i 0.2 -c 100"
 
 # Compinit
 autoload -Uz compinit
+zmodload zsh/datetime zsh/stat 2>/dev/null
 local zcompdump="${XDG_CACHE_HOME:-$HOME/.cache}/zsh/zcompdump-${ZSH_VERSION}"
-if [[ -f "$zcompdump" && $(($(date +%s) - $(stat -c %Y "$zcompdump"))) -lt 86400 ]]; then
+mkdir -p "${zcompdump:h}"
+local -a zstat_out
+if [[ -f "$zcompdump" ]] && zstat -A zstat_out +mtime -- "$zcompdump" 2>/dev/null && (( EPOCHSECONDS - zstat_out[1] < 86400 )); then
   compinit -C -d "$zcompdump"
 else
   compinit -d "$zcompdump"
@@ -80,14 +83,18 @@ fi
 #
 eval "$(starship init zsh)"
 
-# theFUCK
+# theFUCK (carga diferida)
 if (( ${+commands[thefuck]} )); then
-  eval "$(thefuck --alias FUCK)"
+  FUCK() {
+    unset -f FUCK
+    eval "$(thefuck --alias FUCK)"
+    FUCK "$@"
+  }
 fi
 
 # Spicetify Update
 alias spiceupdate="spicetify update && spicetify restore && spicetify backup && spicetify backup apply"
-export PATH=$PATH:/home/wan/.spicetify
+[[ -d "$HOME/.spicetify" ]] && path+=("$HOME/.spicetify")
 
 # WGET
 alias wget="wget --hsts-file=$XDG_DATA_HOME/wget-hsts"
@@ -101,3 +108,6 @@ export HISTSIZE=10000
 export SAVEHIST=10000
 setopt EXTENDED_HISTORY
 setopt INC_APPEND_HISTORY
+
+# Syntax highlighting (debe cargarse al final)
+plug "zsh-users/zsh-syntax-highlighting"
