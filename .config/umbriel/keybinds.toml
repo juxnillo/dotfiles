@@ -1,0 +1,128 @@
+[keybinds]
+# Aplicaciones y Noctalia
+"Mod+A" = "spawn kitty"
+"Mod+D" = "spawn noctalia msg panel-toggle launcher"
+"Mod+E" = "spawn noctalia msg panel-toggle session"
+"Mod+1" = "spawn brave-origin-nightly"
+"Mod+2" = "spawn zeditor"
+
+# Acciones principales
+"Mod+S" = { action = "overview-toggle", repeat = false }
+"Mod+Q" = { action = "window-close", repeat = false }
+"Mod+T" = { action = "column-toggle-tabbed", repeat = false }
+"Mod+Shift+E" = "session-quit"
+"Ctrl+Alt+Delete" = "session-quit"
+"Mod+Shift+P" = "dpms-off"
+
+# Ventanas flotantes
+"Mod+V" = "window-toggle-floating"
+"Mod+Shift+V" = "window-focus-switch-floating"
+
+# Enfoque de ventanas / columnas
+"Mod+Left" = "window-focus-left"
+"Mod+Down" = "window-focus-down"
+"Mod+Up" = "window-focus-up"
+"Mod+Right" = "window-focus-right"
+"Mod+Home" = "column-focus-first"
+"Mod+End" = "column-focus-last"
+
+# Enfoque de espacios de trabajo
+"Mod+Page_Down" = "workspace-next"
+"Mod+Page_Up" = "workspace-previous"
+
+# Enfoque de monitores
+"Ctrl+Left" = "output-focus-left"
+"Ctrl+Down" = "output-focus-down"
+"Ctrl+Up" = "output-focus-up"
+"Ctrl+Right" = "output-focus-right"
+
+# Mover ventanas y columnas
+"Mod+Ctrl+Left" = "column-move-left"
+"Mod+Ctrl+Down" = "window-move-down"
+"Mod+Ctrl+Up" = "window-move-up"
+"Mod+Ctrl+Right" = "column-move-right"
+"Mod+Ctrl+H" = "column-move-left"
+"Mod+Ctrl+J" = "window-move-down"
+"Mod+Ctrl+K" = "window-move-up"
+"Mod+Ctrl+L" = "column-move-right"
+"Mod+Ctrl+Home" = "column-move-to-first"
+"Mod+Ctrl+End" = "column-move-to-last"
+
+# Mover columnas a espacios de trabajo
+"Mod+Ctrl+1" = "column-move-to-workspace --index 1"
+"Mod+Ctrl+2" = "column-move-to-workspace --index 2"
+"Mod+Ctrl+3" = "column-move-to-workspace --index 3"
+"Mod+Ctrl+4" = "column-move-to-workspace --index 4"
+"Mod+Ctrl+5" = "column-move-to-workspace --index 5"
+"Mod+Ctrl+6" = "column-move-to-workspace --index 6"
+"Mod+Ctrl+7" = "column-move-to-workspace --index 7"
+"Mod+Ctrl+8" = "column-move-to-workspace --index 8"
+"Mod+Ctrl+9" = "column-move-to-workspace --index 9"
+
+# Mover espacios de trabajo entre posiciones / monitores
+"Mod+Shift+Page_Down" = "workspace-move-down"
+"Mod+Shift+Page_Up" = "workspace-move-up"
+"Mod+Shift+U" = "workspace-move-down"
+"Mod+Shift+I" = "workspace-move-up"
+"Mod+Ctrl+Page_Down" = "column-move-to-workspace-next"
+"Mod+Ctrl+Page_Up" = "column-move-to-workspace-previous"
+
+# Consumir / expulsar ventanas de columnas vecinas
+"Mod+BracketLeft" = "window-consume-or-expel-left"
+"Mod+BracketRight" = "window-consume-or-expel-right"
+
+# Mover columnas a otro monitor
+"Mod+Shift+Left" = "column-move-to-output-left"
+"Mod+Shift+Down" = "column-move-to-output-down"
+"Mod+Shift+Up" = "column-move-to-output-up"
+"Mod+Shift+Right" = "column-move-to-output-right"
+"Mod+Shift+H" = "column-move-to-output-left"
+"Mod+Shift+J" = "column-move-to-output-down"
+"Mod+Shift+K" = "column-move-to-output-up"
+"Mod+Shift+L" = "column-move-to-output-right"
+
+# Capturas
+"Print" = "spawn noctalia msg screenshot-region"
+"Ctrl+Print" = "spawn noctalia msg screenshot-output"
+"Alt+Print" = "spawn noctalia msg screenshot-window"
+
+# Volumen y multimedia
+"XF86AudioRaiseVolume" = "spawn wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.1+ -l 1.0"
+"XF86AudioLowerVolume" = "spawn wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.1-"
+"XF86AudioMute" = { action = "spawn wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle", repeat = false }
+"XF86AudioMicMute" = { action = "spawn wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle", repeat = false }
+"XF86AudioPlay" = { action = "spawn playerctl play-pause", repeat = false }
+"XF86AudioStop" = { action = "spawn playerctl stop", repeat = false }
+"XF86AudioPrev" = "spawn playerctl previous"
+"XF86AudioNext" = "spawn playerctl next"
+
+# Desplazamiento por espacios de trabajo y columnas
+"Mod+WheelDown" = "workspace-next"
+"Mod+WheelUp" = "workspace-previous"
+"Mod+Ctrl+WheelDown" = "column-move-to-workspace-next"
+"Mod+Ctrl+WheelUp" = "column-move-to-workspace-previous"
+"Mod+WheelRight" = "layout-scroll-right"
+"Mod+WheelLeft" = "layout-scroll-left"
+"Mod+Ctrl+WheelRight" = "column-move-right"
+"Mod+Ctrl+WheelLeft" = "column-move-left"
+"Mod+Shift+WheelDown" = "window-focus-right"
+"Mod+Shift+WheelUp" = "window-focus-left"
+"Mod+Ctrl+Shift+WheelDown" = "column-move-right"
+"Mod+Ctrl+Shift+WheelUp" = "column-move-left"
+
+# Tamaño y disposición
+"Mod+F" = "window-toggle-maximize"
+"Mod+Shift+F" = "window-toggle-fullscreen"
+"Mod+Ctrl+F" = "window-set-primary-extent 1.0"
+"Mod+Alt+F" = "window-toggle-windowed-fullscreen"
+"Mod+R" = "window-cycle-primary-extent"
+"Mod+Shift+R" = "window-cycle-secondary-extent"
+"Mod+Ctrl+R" = "window-set-secondary-extent 1.0"
+"Mod+C" = "column-center"
+"Mod+Minus" = "window-modify-primary-extent -0.1"
+"Mod+Equal" = "window-modify-primary-extent +0.1"
+"Mod+Shift+Minus" = "window-modify-secondary-extent -0.1"
+"Mod+Shift+Equal" = "window-modify-secondary-extent +0.1"
+
+# Bloqueo de atajos de teclado por aplicaciones
+"Mod+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }

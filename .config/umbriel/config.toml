@@ -1,0 +1,57 @@
+[include]
+files = [
+  "outputs.toml",
+  "input.toml",
+  "appearance.toml",
+  "keybinds.toml",
+  "rules.toml",
+]
+
+[general]
+autostart = [
+  "dbus-update-activation-environment --systemd DISPLAY WAYLAND_DISPLAY XDG_CURRENT_DESKTOP",
+  "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1",
+  "gnome-keyring-daemon",
+  "noctalia",
+]
+mod_key = "Super"
+xwayland = true
+
+[environment]
+MOZ_ENABLE_WAYLAND = "1"
+QT_QPA_PLATFORM = "wayland"
+ELECTRON_OZONE_PLATFORM_HINT = "auto"
+XCURSOR_THEME = "Bibata-Modern-Ice"
+XCURSOR_SIZE = "34"
+
+[layout]
+mode = "scrolling"
+gap = 12
+extent_presets = [0.5, 1.0]
+
+[layout.scrolling]
+default_extent_fraction = 1.0
+center_underfull_strip = true
+
+[overview]
+zoom = 0.5
+
+[colors.overview]
+background_tint = "#1e1e2e"
+
+[animation]
+enabled = true
+duration_ms = 250
+curve = "easeout"
+
+[animation.windows_in]
+enabled = true
+style = "popin"
+scale = 0.92
+
+[animation.windows_out]
+enabled = true
+style = "fade"
+
+[animation.layers]
+enabled = false

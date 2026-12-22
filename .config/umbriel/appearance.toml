@@ -1,0 +1,31 @@
+[colors]
+background = "#1a1b26"
+text_primary = "#c0caf5"
+text_muted = "#a9b1d6"
+accent_primary = "#7aa2f7"
+accent_secondary = "#bb9af7"
+warning = "#e0af68"
+error = "#f7768e"
+insert_hint = "#7aa2f780"
+backdrop = "#1e1e2e"
+shadow = "#00000070"
+
+[colors.border]
+focused = "#7aa2f7"
+unfocused = "#3b4261"
+outer = "#3b4261"
+
+[colors.overview]
+background_tint = "#1e1e2e"
+
+[appearance]
+prefer_no_csd = true
+border_width = 0
+outer_border_width = 0
+corner_radius = 25
+
+[appearance.shadow]
+enabled = true
+softness = 40
+offset_x = 0
+offset_y = 5

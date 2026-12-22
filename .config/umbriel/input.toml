@@ -1,0 +1,19 @@
+[input.keyboard]
+layout = "es"
+options = "grp:rctrl_rshift_toggle"
+numlock_toggle = true
+
+[input.touchpad]
+enabled = false
+
+[input.cursor]
+theme = "Bibata-Modern-Ice"
+size = 34
+
+# Niri tenía touchpad y trackpoint desactivados.
+# El touchpad queda desactivado arriba. Para desactivar el TrackPoint,
+# identifica su nombre exacto con `libinput list-devices` y añade:
+#
+# [[input.device]]
+# name = "NOMBRE EXACTO DEL TRACKPOINT"
+# enabled = false

@@ -1,0 +1,8 @@
+[[window_rule]]
+corner_radius = 25
+shadow = true
+
+[[window_rule]]
+match.app_id = "firefox$"
+match.title = "^Picture-in-Picture$"
+default_floating = true
