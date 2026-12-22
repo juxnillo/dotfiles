@@ -1,8 +1,0 @@
-# This is the configuration file for Ghostty.
-
-theme =
-font-family = FiraCode Nerd Font Mono
-font-size = 13
-shell-integration = zsh
-background-opacity = 0.90
-background-blur = 1

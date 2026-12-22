@@ -1,7 +1,6 @@
 prefer-no-csd
 
 environment {
-    DISPLAY ":0"
     XDG_CURRENT_DESKTOP "niri"
     XDG_SESSION_TYPE "wayland"
     MOZ_ENABLE_WAYLAND "1"

@@ -1,8 +1,7 @@
 # Exports
 typeset -U path
 export EZA_COLORS="di=35:ln=92:ex=93:*.rs=31"
-export PNPM_HOME="/home/wan/.local/share/pnpm"
-path=("$PNPM_HOME" $path "$HOME/.local/bin")
+export PNPM_HOME="${XDG_DATA_HOME}/pnpm"
 
 # Sources
 source /usr/share/fzf/completion.zsh
@@ -25,7 +24,7 @@ alias pacls="pacman -Q"
 alias aurls="pacman -Qm"
 alias yay="paru"
 alias orphan="pacman -Qdtq"
-alias killorphan="sudo pacman -Qtdq | sudo pacman -Rns -"
+alias killorphan="pacman -Qtdq | xargs -r sudo pacman -Rns -"
 
 # Archivos & procesos
 alias c="clear"
@@ -39,7 +38,7 @@ alias lobby="rm -rf"
 alias fuckoff="pkill -u"
 alias reload="exec zsh"
 alias mkdir="mkdir -pv"
-alias mount="mount | column -t"
+alias mounts="mount | column -t"
 alias ..="cd .."
 alias ff="fastfetch"
 

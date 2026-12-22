@@ -10,8 +10,7 @@ files = [
 [general]
 autostart = [
   "dbus-update-activation-environment --systemd DISPLAY WAYLAND_DISPLAY XDG_CURRENT_DESKTOP",
-  "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1",
-  "gnome-keyring-daemon",
+  "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1", 
   "noctalia",
 ]
 mod_key = "Super"
