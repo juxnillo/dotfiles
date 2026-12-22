@@ -24,7 +24,7 @@ alias pacls="pacman -Q"
 alias aurls="pacman -Qm"
 alias yay="paru"
 alias orphan="pacman -Qdtq"
-alias killorphan="pacman -Qtdq | xargs -r sudo pacman -Rns -"
+alias killorphan="pacman -Qtdq | xargs -r sudo pacman -Rns "
 
 # Archivos & procesos
 alias c="clear"
