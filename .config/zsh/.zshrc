@@ -79,10 +79,9 @@ fi
 # eval "$(oh-my-posh init zsh --config $HOME/.config/ohmyposh/broski-theme.omp.json)"
 
 # Prompt Starship
-#
 eval "$(starship init zsh)"
 
-# theFUCK (carga diferida)
+# theFUCK
 if (( ${+commands[thefuck]} )); then
   FUCK() {
     unset -f FUCK
@@ -99,7 +98,7 @@ alias spiceupdate="spicetify update && spicetify restore && spicetify backup && 
 alias wget="wget --hsts-file=$XDG_DATA_HOME/wget-hsts"
 
 # Android
-alias adb="HOME="$XDG_DATA_HOME"/android /usr/bin/adb"
+alias adb='HOME="$XDG_DATA_HOME"/android adb'
 
 # Histfile config
 export HISTFILE="$XDG_CONFIG_HOME/zsh/.zsh_history"
@@ -108,5 +107,5 @@ export SAVEHIST=10000
 setopt EXTENDED_HISTORY
 setopt INC_APPEND_HISTORY
 
-# Syntax highlighting (debe cargarse al final)
+# Syntax highlighting
 plug "zsh-users/zsh-syntax-highlighting"

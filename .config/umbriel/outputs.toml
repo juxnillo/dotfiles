@@ -1,6 +1,3 @@
-# Conserva la disposición que tenías en Niri.
-# Comprueba los nombres reales con: umbriel outputs
-
 [output."DP-3"]
 mode = "1920x1080@144"
 position = [1920, 0]

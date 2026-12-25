@@ -8,6 +8,7 @@ files = [
 ]
 
 [general]
+show_cheatsheet = false
 autostart = [
   "dbus-update-activation-environment --systemd DISPLAY WAYLAND_DISPLAY XDG_CURRENT_DESKTOP",
   "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1", 
@@ -20,6 +21,7 @@ xwayland = true
 MOZ_ENABLE_WAYLAND = "1"
 QT_QPA_PLATFORM = "wayland"
 ELECTRON_OZONE_PLATFORM_HINT = "auto"
+_JAVA_AWT_WM_NONREPARENTING = "1"
 XCURSOR_THEME = "Bibata-Modern-Ice"
 XCURSOR_SIZE = "34"
 

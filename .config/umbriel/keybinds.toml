@@ -83,7 +83,7 @@
 
 # Capturas
 "Print" = "spawn noctalia msg screenshot-region"
-"Ctrl+Print" = "spawn noctalia msg screenshot-output"
+"Ctrl+Print" = "spawn noctalia msg screenshot-fullscreen"
 "Alt+Print" = "spawn noctalia msg screenshot-window"
 
 # Volumen y multimedia
